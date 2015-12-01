@@ -2,7 +2,7 @@
 ## This is the Gigapixel capstone team at Northern Arizona University class of 2016.
 
 ### Getting started:
-* What the heck are we actually doing?
+* What are we actually doing?
     * What is a gigapixel?
         * A gigapixel is one million pixels
     * Our goals
