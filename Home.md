@@ -20,8 +20,13 @@
         * Professor of Computer Science at NAU
         * Computer Science and Electrical Engineering Chair
 * How to pull the project from our repository
+    * Clone the project using git
     * How to pull submodules from forked repositories
+        * Use the command "git submodule update --init --recursive" without the quotation marks
 * How to build the project on your computer
     * Windows
+        * Build using Visual studio
     * Linux
+        * Build using the makefile
     * OSX
+        * Build using the makefile, currently untested.
