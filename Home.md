@@ -4,10 +4,14 @@
 ### Getting started:
 * What the heck are we actually doing?
     * What is a gigapixel?
-        * A gigapixel is one million pixels.
+        * A gigapixel is one million pixels
+    * Our goals
+        * Create a stochastic image reader inside of GDAL
+            * A link to GDAL's home page can be found [here.](http://www.gdal.org/)
+        * Create an interactive image viewer to utilize the reader that we create
 
 * About our sponsor:
-    * USGS - The United States Geological survey website can be found here: http://www.usgs.gov/
+    * USGS - The United States Geological survey website can be found [here.](http://www.usgs.gov/)
     * Trent Hare
         * Trent Hare works at the USGS here in Flagstaff, Arizona.
         * Graduated from NAU with a B.S. in Computer Mathematics and a M.S.E. in Computer Science
