@@ -14,7 +14,7 @@
     * USGS - The United States Geological survey website can be found [here](http://www.usgs.gov/)
     * Trent Hare
         * Trent Hare works at the USGS here in Flagstaff, Arizona.
-        * Graduated from NAU with a B.S. in Computer Mathematics and a M.S.E. in Computer Science
+        * Graduated from NAU with a B.S. in Computer Mathematics and an M.S.E. in Computer Science
         * Skilled in GIS-based analysis and creation of geospatial tools
     * Dr. James Palmer
         * Professor of Computer Science at NAU
@@ -29,4 +29,4 @@
     * Linux
         * Build using the makefile
     * OSX
-        * Build using the makefile, currently untested.
+        * Build using the makefile
